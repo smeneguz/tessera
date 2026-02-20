@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+dist-ssr/
+build/
+frontend/dist/
+frontend/node_modules/
+contracts/build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE & editor
+.vscode/
+.idea/
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude Code local settings
+.claude/
+
+# Move lock (regenerated on build)
+contracts/Move.lock
+
+# IOTA local config
+.iota/
+iota-client-config/
+
+# Vercel
+.vercel/
+
+# Backups / temp
+*.bak
+*.old
+*.tmp
+
+# Personal notes (not for repo)
+GUIDA_DEMO.md
+TESSERA.md

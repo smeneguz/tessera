@@ -1,0 +1,13 @@
+[package]
+name = "tessera"
+edition = "2024.beta"
+
+[dependencies]
+Iota = { git = "https://github.com/iotaledger/iota.git", subdir = "crates/iota-framework/packages/iota-framework", rev = "testnet", override = true }
+
+[addresses]
+tessera = "0x0"
+
+[dev-dependencies]
+
+[dev-addresses]
